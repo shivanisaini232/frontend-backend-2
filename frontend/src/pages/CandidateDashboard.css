@@ -1,0 +1,266 @@
+.candidate-dashboard {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 40px 24px;
+    color: #1f2937;
+  }
+  
+  .candidate-dashboard-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+    margin-bottom: 32px;
+  }
+  
+  .candidate-dashboard-subtitle {
+    color: #6366f1;
+    font-size: 14px;
+    font-weight: 600;
+    margin: 0 0 8px;
+  }
+  
+  .candidate-dashboard-header h1 {
+    font-size: 32px;
+    margin: 0 0 10px;
+  }
+  
+  .candidate-dashboard-header p:last-child {
+    color: #6b7280;
+    margin: 0;
+  }
+  
+  .candidate-browse-jobs-btn {
+    display: inline-block;
+    background: #4f46e5;
+    color: #ffffff;
+    padding: 12px 20px;
+    border-radius: 8px;
+    text-decoration: none;
+    font-weight: 600;
+    white-space: nowrap;
+  }
+  
+  .candidate-browse-jobs-btn:hover {
+    background: #4338ca;
+  }
+  
+  .candidate-dashboard-stats {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+    margin-bottom: 36px;
+  }
+  
+  .candidate-stat-card {
+    background: #ffffff;
+    border: 1px solid #e5e7eb;
+    border-radius: 12px;
+    padding: 24px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.03);
+  }
+  
+  .candidate-stat-card h3 {
+    color: #6b7280;
+    font-size: 15px;
+    font-weight: 500;
+    margin: 0 0 16px;
+  }
+  
+  .candidate-stat-card strong {
+    display: block;
+    color: #111827;
+    font-size: 32px;
+    margin-bottom: 8px;
+  }
+  
+  .candidate-stat-card p {
+    color: #9ca3af;
+    font-size: 13px;
+    margin: 0;
+  }
+  
+  .candidate-dashboard-sections {
+    display: flex;
+    flex-direction: column;
+    gap: 32px;
+  }
+  
+  .candidate-dashboard-section {
+    background: #ffffff;
+    border: 1px solid #e5e7eb;
+    border-radius: 12px;
+    padding: 24px;
+  }
+  
+  .candidate-section-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 16px;
+    margin-bottom: 22px;
+  }
+  
+  .candidate-section-heading h2 {
+    font-size: 20px;
+    margin: 0;
+  }
+  
+  .candidate-section-heading a {
+    color: #4f46e5;
+    font-size: 14px;
+    font-weight: 600;
+    text-decoration: none;
+  }
+  
+  .candidate-section-heading a:hover {
+    text-decoration: underline;
+  }
+  
+  .candidate-quick-actions {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 18px;
+  }
+  
+  .candidate-action-card {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    padding: 20px;
+    border: 1px solid #e5e7eb;
+    border-radius: 10px;
+    color: #1f2937;
+    text-decoration: none;
+    transition: border-color 0.2s ease, background 0.2s ease;
+  }
+  
+  .candidate-action-card:hover {
+    border-color: #6366f1;
+    background: #f9fafb;
+  }
+  
+  .candidate-action-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 44px;
+    height: 44px;
+    flex-shrink: 0;
+    background: #eef2ff;
+    color: #4f46e5;
+    border-radius: 10px;
+    font-size: 24px;
+  }
+  
+  .candidate-action-card h3 {
+    font-size: 16px;
+    margin: 0 0 6px;
+  }
+  
+  .candidate-action-card p {
+    color: #6b7280;
+    font-size: 13px;
+    margin: 0;
+  }
+  
+  .candidate-recommended-jobs {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+  }
+  
+  .candidate-recommended-job {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+    padding: 18px;
+    border: 1px solid #e5e7eb;
+    border-radius: 10px;
+  }
+  
+  .candidate-recommended-job h3 {
+    font-size: 16px;
+    margin: 0 0 6px;
+  }
+  
+  .candidate-recommended-job p {
+    color: #4b5563;
+    font-size: 14px;
+    margin: 0 0 6px;
+  }
+  
+  .candidate-recommended-job span {
+    color: #6b7280;
+    font-size: 13px;
+  }
+  
+  .candidate-recommended-job > a {
+    background: #eef2ff;
+    color: #4338ca;
+    padding: 9px 14px;
+    border-radius: 7px;
+    text-decoration: none;
+    font-size: 13px;
+    font-weight: 600;
+    white-space: nowrap;
+  }
+  
+  .candidate-recommended-job > a:hover {
+    background: #e0e7ff;
+  }
+  
+  .candidate-empty-state {
+    text-align: center;
+    padding: 40px 20px;
+  }
+  
+  .candidate-empty-state h3 {
+    font-size: 18px;
+    margin: 0 0 8px;
+  }
+  
+  .candidate-empty-state p {
+    color: #6b7280;
+    margin: 0;
+  }
+  
+  @media (max-width: 900px) {
+    .candidate-dashboard-stats {
+      grid-template-columns: repeat(2, 1fr);
+    }
+  
+    .candidate-quick-actions {
+      grid-template-columns: 1fr;
+    }
+  }
+  
+  @media (max-width: 600px) {
+    .candidate-dashboard {
+      padding: 24px 16px;
+    }
+  
+    .candidate-dashboard-header {
+      flex-direction: column;
+      align-items: flex-start;
+    }
+  
+    .candidate-dashboard-header h1 {
+      font-size: 26px;
+    }
+  
+    .candidate-dashboard-stats {
+      grid-template-columns: 1fr;
+      gap: 14px;
+    }
+  
+    .candidate-dashboard-section {
+      padding: 18px;
+    }
+  
+    .candidate-recommended-job {
+      align-items: flex-start;
+      flex-direction: column;
+    }
+  }
